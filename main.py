@@ -1,18 +1,18 @@
 import os
 
-# Perfect Iced Matcha Latte in Grams, v7
-# Ratio headline, two-stage whisk, big-ice dilution control, chilled
-# glass, sharp layer cue, measured stir, temperature tip with payoff.
+# Perfect Iced Matcha Latte in Grams, v8
+# Serves, sift rationale, sugar swap grams, milk swap effect,
+# two-stage whisk, big-ice dilution control, temperature tip.
 text = (
-    "Perfect Iced Matcha Latte (4:60:180)\n"
-    "Sift 4 g ceremonial matcha. Add 20 g water at 80°C; whisk to a "
-    "paste. Add 40 g more; whisk W-strokes 20 seconds to glossy fine "
-    "foam, zero lumps. Stir in 12 g honey while warm.\n"
-    "Chill a 400 ml glass. Add 120 g big ice, then 180 g cold whole "
-    "milk. Pour matcha slowly over a spoon's back: sharp "
-    "green-over-white layers. Stir 3 turns, then sip.\n"
-    "Tip: 80°C, never boiling, keeps it sweet and vivid, not bitter; "
-    "big ice melts slow, last sip stays balanced."
+    "Perfect Iced Matcha Latte (4:60:180, serves 1)\n"
+    "Sift 4 g ceremonial matcha (unsifted = lumps). Whisk with 20 g "
+    "water at 80°C to a paste, add 40 g, whisk W-strokes 20 seconds "
+    "till glossy, fine foam. Stir 12 g honey in warm, or 10 g sugar.\n"
+    "Chill 400 ml glass; 120 g big ice, 180 g cold whole milk (oat: "
+    "sweeter, thinner). Pour matcha over a spoon's back: sharp "
+    "green-over-white. Stir 3 turns, sip.\n"
+    "Tip: 80°C, never boiling—sweet, vivid, not bitter. Big ice melts "
+    "slow; last sip balanced, never watery."
 )
 
 assert 1 <= len(text) <= 500, len(text)
