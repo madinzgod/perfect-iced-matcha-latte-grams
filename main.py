@@ -1,17 +1,17 @@
 import os
 
-# Perfect Iced Matcha Latte in Grams, v5
-# Final-strength: exact gram splits, paste-then-foam whisk, honey while
-# warm, fridge-cold milk, spoon layer, taste cue, one temperature tip.
+# Perfect Iced Matcha Latte in Grams, v6
+# Back-of-spoon layer, milk-first order explicit, fine-foam whisk cue,
+# exact gram splits, honey while warm, one temperature tip.
 text = (
     "Perfect Iced Matcha Latte\n"
     "Whisk: sift 4 g ceremonial matcha; add 20 g water at 80°C, whisk "
     "to a smooth paste, then add 40 g water and whisk fast in W strokes "
-    "20 seconds until glossy, fine foam, no lumps. Stir in 12 g honey "
-    "while warm until dissolved.\n"
-    "Layer: 120 g ice in a 400 ml glass, 180 g fridge-cold whole milk, "
-    "then pour matcha slowly over a spoon, green over white. Stir "
-    "before drinking: vivid, creamy, gently sweet.\n"
+    "20 seconds until glossy with fine foam, no lumps. Stir in 12 g "
+    "honey while warm until dissolved.\n"
+    "Layer: 120 g ice in a 400 ml glass, 180 g fridge-cold whole milk "
+    "first, then matcha poured slowly over the back of a spoon, green "
+    "over white. Stir before drinking.\n"
     "Tip: 80°C, never boiling, keeps matcha sweet, not bitter."
 )
 
