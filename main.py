@@ -1,17 +1,19 @@
 import os
 
-# Perfect Iced Matcha Latte in Grams, v2
-# Two-stage whisk: sift, paste with a third of the water, then foam;
-# honey dissolves while warm; matcha layered over milk and ice.
+# Perfect Iced Matcha Latte in Grams, v3
+# Numbered two-step build: paste-then-foam whisk with exact gram splits,
+# honey in while warm, clean spoon-layered pour over whole milk and ice.
 text = (
     "Perfect Iced Matcha Latte\n"
-    "Sift 4 g ceremonial matcha; add 20 g water at 80°C, whisk to a "
-    "smooth paste, then add 40 g water and whisk in fast W strokes "
-    "20 seconds until glossy, foamy and lump-free. Stir in 12 g honey while warm.\n"
-    "In a 400 ml glass put 120 g ice and 180 g cold milk; pour the "
-    "matcha slowly over a spoon to layer green over white. "
-    "Stir before drinking.\n"
-    "Tip: 80°C, never boiling, keeps matcha sweet, not bitter."
+    "1) Sift 4 g ceremonial matcha. Add 20 g water at 80°C; whisk to "
+    "a smooth paste. Add 40 g more 80°C water; whisk fast in W strokes "
+    "20 seconds until glossy, fine foam, no lumps. Stir in 12 g honey "
+    "while warm until dissolved.\n"
+    "2) Put 120 g ice in a 400 ml glass, add 180 g cold whole milk, "
+    "then pour matcha slowly over a spoon for clean green-over-white "
+    "layers. Stir before drinking.\n"
+    "Tip: 80°C, not boiling, keeps ceremonial matcha sweet instead "
+    "of bitter."
 )
 
 assert 1 <= len(text) <= 500, len(text)
